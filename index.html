@@ -1,0 +1,389 @@
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="theme-color" content="#080d1c">
+
+  <title>RealShift AI | Real-Time AI Transformation</title>
+
+  <meta name="description"
+
+    content="RealShift AI brings real-time, consent-based face, body and voice transformation into one creative studio.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+  <header class="navbar">
+
+    <a href="#" class="brand">
+
+      <span class="brand-icon">R</span>
+
+      <span>RealShift<span class="brand-highlight"> AI</span></span>
+
+    </a>
+
+    <nav class="nav-links">
+
+      <a href="#features">Features</a>
+
+      <a href="#studio">Live Studio</a>
+
+      <a href="#compatibility">Compatibility</a>
+
+    </nav>
+
+    <a href="#studio" class="nav-button">Launch Studio</a>
+
+  </header>
+
+  <main>
+
+    <section class="hero">
+
+      <div class="hero-content">
+
+        <span class="eyebrow">
+
+          <span class="status-dot"></span>
+
+          NEXT-GENERATION AI CREATIVE STUDIO
+
+        </span>
+
+        <h1>
+
+          Transform Your Look.
+
+          <span>Change Your Voice.</span>
+
+        </h1>
+
+        <p class="hero-description">
+
+          Experience real-time AI-powered appearance and voice
+
+          transformation through one powerful creative platform.
+
+        </p>
+
+        <div class="hero-actions">
+
+          <a href="#studio" class="primary-button">
+
+            Enter Live Studio →
+
+          </a>
+
+          <a href="#features" class="secondary-button">
+
+            Explore Features
+
+          </a>
+
+        </div>
+
+        <div class="hero-note">
+
+          Designed for creative use with consent and privacy controls.
+
+        </div>
+
+      </div>
+
+      <div class="hero-visual">
+
+        <div class="visual-glow"></div>
+
+        <div class="visual-card">
+
+          <div class="visual-top">
+
+            <span>REALSHIFT ENGINE</span>
+
+            <span class="live-label">● SYSTEM PREVIEW</span>
+
+          </div>
+
+          <div class="visual-placeholder">
+
+            <div class="scan-circle">
+
+              <span>AI</span>
+
+            </div>
+
+            <p>Real-time transformation workspace</p>
+
+          </div>
+
+          <div class="visual-bottom">
+
+            <span>FACE AI</span>
+
+            <span>BODY AI</span>
+
+            <span>VOICE AI</span>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <section class="section" id="features">
+
+      <div class="section-heading">
+
+        <span class="eyebrow">POWERFUL TECHNOLOGY</span>
+
+        <h2>One Studio. Multiple Possibilities.</h2>
+
+        <p>Explore the core technologies planned for RealShift AI.</p>
+
+      </div>
+
+      <div class="feature-grid">
+
+        <article class="feature-card">
+
+          <div class="feature-icon">◈</div>
+
+          <h3>Realistic Face Transformation</h3>
+
+          <p>
+
+            Transform facial appearance while preserving natural
+
+            expressions and movement, with permission from the people involved.
+
+          </p>
+
+          <span class="feature-tag">AI FACE ENGINE</span>
+
+        </article>
+
+        <article class="feature-card">
+
+          <div class="feature-icon">✧</div>
+
+          <h3>Full-Body Transformation</h3>
+
+          <p>
+
+            Explore realistic appearance transformation across the
+
+            body while maintaining natural movement.
+
+          </p>
+
+          <span class="feature-tag">AI BODY ENGINE</span>
+
+        </article>
+
+        <article class="feature-card">
+
+          <div class="feature-icon">♫</div>
+
+          <h3>Live Voice Transformation</h3>
+
+          <p>
+
+            Create real-time voice effects with adjustable voice
+
+            characteristics and clear audio.
+
+          </p>
+
+          <span class="feature-tag">AI VOICE ENGINE</span>
+
+        </article>
+
+      </div>
+
+    </section>
+
+    <section class="section studio-section" id="studio">
+
+      <div class="section-heading">
+
+        <span class="eyebrow">YOUR CREATIVE WORKSPACE</span>
+
+        <h2>Live Transformation Studio</h2>
+
+        <p>Start with your camera and microphone preview.</p>
+
+      </div>
+
+      <div class="studio-panel">
+
+        <div class="studio-header">
+
+          <div>
+
+            <h3>Live Preview</h3>
+
+            <p>Your camera workspace</p>
+
+          </div>
+
+          <span class="studio-status" id="status">
+
+            ● READY
+
+          </span>
+
+        </div>
+
+        <div class="camera-screen">
+
+          <video id="cameraPreview" autoplay playsinline muted></video>
+
+          <div class="camera-placeholder" id="placeholder">
+
+            <div class="camera-symbol">◉</div>
+
+            <h3>Your camera preview will appear here</h3>
+
+            <p>Allow camera access to begin.</p>
+
+          </div>
+
+        </div>
+
+        <div class="studio-controls">
+
+          <button class="control-button primary-button" id="cameraBtn">
+
+            Start Camera
+
+          </button>
+
+          <button class="control-button secondary-button" id="micBtn">
+
+            Enable Microphone
+
+          </button>
+
+          <button class="control-button stop-button" id="stopBtn">
+
+            Stop
+
+          </button>
+
+        </div>
+
+        <p class="privacy-note">
+
+          Camera and microphone access require your permission.
+
+          Your preview is not automatically broadcast to other people.
+
+        </p>
+
+      </div>
+
+    </section>
+
+    <section class="section" id="compatibility">
+
+      <div class="section-heading">
+
+        <span class="eyebrow">CONNECTED EXPERIENCES</span>
+
+        <h2>Designed for Your Calling Workflow</h2>
+
+        <p>
+
+          Planned compatibility through supported browser and
+
+          desktop companion integrations.
+
+        </p>
+
+      </div>
+
+      <div class="platform-grid">
+
+        <div class="platform-item">WhatsApp</div>
+
+        <div class="platform-item">Instagram</div>
+
+        <div class="platform-item">Messenger</div>
+
+        <div class="platform-item">Telegram</div>
+
+        <div class="platform-item">Zoom</div>
+
+        <div class="platform-item">Google Meet</div>
+
+      </div>
+
+      <p class="compatibility-note">
+
+        These are planned integration targets, not active connections.
+
+        Availability depends on each platform's supported camera and
+
+        microphone integration.
+
+      </p>
+
+    </section>
+
+    <section class="privacy-section">
+
+      <h2>Privacy and Responsible Use</h2>
+
+      <p>
+
+        RealShift AI is intended for creative transformations using
+
+        your own likeness or material you have permission to use.
+
+        Never use it to impersonate someone or mislead others.
+
+      </p>
+
+    </section>
+
+  </main>
+
+  <footer class="footer">
+
+    <a href="#" class="brand">
+
+      <span class="brand-icon">R</span>
+
+      <span>RealShift<span class="brand-highlight"> AI</span></span>
+
+    </a>
+
+    <p>© 2026 RealShift AI. All rights reserved.</p>
+
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
