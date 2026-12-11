@@ -1,0 +1,639 @@
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="theme-color" content="#080d20">
+
+  <title>RealShift AI | Transform Your Digital Presence</title>
+
+  <meta name="description" content="RealShift AI is a platform for real-time appearance and voice transformation.">
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+  <!-- NAVIGATION -->
+
+  <header class="navbar">
+
+    <a href="#" class="brand">RealShift <span>AI</span></a>
+
+    <nav class="nav-links">
+
+      <a href="#features">Features</a>
+
+      <a href="#studio">Live Studio</a>
+
+      <a href="#compatibility">Compatibility</a>
+
+    </nav>
+
+    <div class="nav-actions">
+
+      <button class="login-btn" onclick="showAuth('login')">
+
+        Login
+
+      </button>
+
+      <button class="nav-button" onclick="showAuth('signup')">
+
+        Get Started
+
+      </button>
+
+    </div>
+
+  </header>
+
+  <!-- HERO -->
+
+  <main>
+
+    <section class="hero">
+
+      <div class="hero-content">
+
+        <p class="eyebrow">THE FUTURE OF REAL-TIME TRANSFORMATION</p>
+
+        <h1>
+
+          Transform Your Look.
+
+          <span>Change Your Voice.</span>
+
+        </h1>
+
+        <p>
+
+          Experience a new generation of real-time digital
+
+          transformation with RealShift AI.
+
+        </p>
+
+        <div class="hero-buttons">
+
+          <button class="nav-button" onclick="showAuth('signup')">
+
+            Create Your Account
+
+          </button>
+
+          <a href="#studio" class="login-btn">
+
+            Explore Studio
+
+          </a>
+
+        </div>
+
+        <p class="small-note">
+
+          Use only faces and voices you own or have permission to use.
+
+        </p>
+
+      </div>
+
+      <div class="hero-visual">
+
+        <div class="visual-card">
+
+          <div class="visual-glow"></div>
+
+          <div class="visual-content">
+
+            <span class="visual-icon">✦</span>
+
+            <h2>RealShift AI</h2>
+
+            <p>Intelligent transformation studio</p>
+
+            <span class="live-indicator">● STUDIO EXPERIENCE</span>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- AUTHENTICATION -->
+
+    <section class="auth-section" id="account">
+
+      <div class="auth-card">
+
+        <h2 id="authHeading">Create Your Account</h2>
+
+        <p>
+
+          Sign up or log in to access your RealShift AI account.
+
+        </p>
+
+        <div class="auth-tabs">
+
+          <button type="button" onclick="showAuth('signup')">
+
+            Sign Up
+
+          </button>
+
+          <button type="button" onclick="showAuth('login')">
+
+            Login
+
+          </button>
+
+        </div>
+
+        <form id="signupForm">
+
+          <label for="signupEmail">Email address</label>
+
+          <input
+
+            id="signupEmail"
+
+            type="email"
+
+            placeholder="Enter your email"
+
+            autocomplete="email"
+
+            required
+
+          >
+
+          <label for="signupPassword">Password</label>
+
+          <input
+
+            id="signupPassword"
+
+            type="password"
+
+            placeholder="Create a password"
+
+            minlength="8"
+
+            autocomplete="new-password"
+
+            required
+
+          >
+
+          <button type="submit" class="nav-button">
+
+            Create Account
+
+          </button>
+
+        </form>
+
+        <form id="loginForm" hidden>
+
+          <label for="loginEmail">Email address</label>
+
+          <input
+
+            id="loginEmail"
+
+            type="email"
+
+            placeholder="Enter your email"
+
+            autocomplete="email"
+
+            required
+
+          >
+
+          <label for="loginPassword">Password</label>
+
+          <input
+
+            id="loginPassword"
+
+            type="password"
+
+            placeholder="Enter your password"
+
+            autocomplete="current-password"
+
+            required
+
+          >
+
+          <button type="submit" class="nav-button">
+
+            Login
+
+          </button>
+
+        </form>
+
+        <p id="authMessage" role="status" aria-live="polite"></p>
+
+        <p class="small-note">
+
+          Email verification may be required before your first login.
+
+        </p>
+
+      </div>
+
+    </section>
+
+    <!-- FEATURES -->
+
+    <section class="features" id="features">
+
+      <div class="section-heading">
+
+        <p class="eyebrow">POWERFUL FEATURES</p>
+
+        <h2>One Studio. New Possibilities.</h2>
+
+        <p>
+
+          Explore the tools planned for the RealShift AI platform.
+
+        </p>
+
+      </div>
+
+      <div class="feature-grid">
+
+        <article class="feature-card">
+
+          <span class="feature-icon">✧</span>
+
+          <h3>AI Face Transformation</h3>
+
+          <p>
+
+            Explore realistic face transformation with natural
+
+            expressions and movement.
+
+          </p>
+
+          <span class="feature-status">AI ENGINE PLANNED</span>
+
+        </article>
+
+        <article class="feature-card">
+
+          <span class="feature-icon">◈</span>
+
+          <h3>Full-Body Transformation</h3>
+
+          <p>
+
+            A planned experience for changing overall appearance
+
+            while preserving natural movement.
+
+          </p>
+
+          <span class="feature-status">IN DEVELOPMENT</span>
+
+        </article>
+
+        <article class="feature-card">
+
+          <span class="feature-icon">♫</span>
+
+          <h3>Voice Transformation</h3>
+
+          <p>
+
+            Explore voice transformation for supported real-time
+
+            audio experiences.
+
+          </p>
+
+          <span class="feature-status">VOICE ENGINE PLANNED</span>
+
+        </article>
+
+      </div>
+
+    </section>
+
+    <!-- LIVE STUDIO -->
+
+    <section class="studio-section" id="studio">
+
+      <div class="section-heading">
+
+        <p class="eyebrow">YOUR CREATIVE SPACE</p>
+
+        <h2>RealShift Live Studio</h2>
+
+        <p>
+
+          Test your camera and microphone permissions.
+
+          AI transformation is not active yet.
+
+        </p>
+
+      </div>
+
+      <div class="studio-card">
+
+        <div class="studio-top">
+
+          <h3>Camera Preview</h3>
+
+          <span id="status">Studio ready</span>
+
+        </div>
+
+        <div class="video-container">
+
+          <video
+
+            id="cameraPreview"
+
+            autoplay
+
+            playsinline
+
+            muted
+
+          ></video>
+
+          <div id="placeholder">
+
+            <span class="camera-symbol">◉</span>
+
+            <h3>Your camera preview</h3>
+
+            <p>Start your camera to see the live preview.</p>
+
+          </div>
+
+        </div>
+
+        <div class="controls">
+
+          <button id="cameraBtn" type="button">
+
+            Start Camera
+
+          </button>
+
+          <button id="micBtn" type="button">
+
+            Start Microphone
+
+          </button>
+
+          <button id="stopBtn" type="button">
+
+            Stop
+
+          </button>
+
+        </div>
+
+        <p class="small-note">
+
+          Camera and microphone access require your permission
+
+          and a secure HTTPS connection.
+
+        </p>
+
+      </div>
+
+    </section>
+
+    <!-- COMPATIBILITY -->
+
+    <section class="compatibility" id="compatibility">
+
+      <div class="section-heading">
+
+        <p class="eyebrow">PLATFORM COMPATIBILITY</p>
+
+        <h2>Designed for Connected Experiences</h2>
+
+        <p>
+
+          External calling-app integration is planned and has
+
+          not yet been implemented.
+
+        </p>
+
+      </div>
+
+      <div class="platform-grid">
+
+        <div class="platform-card">WhatsApp</div>
+
+        <div class="platform-card">Instagram</div>
+
+        <div class="platform-card">Messenger</div>
+
+        <div class="platform-card">Telegram</div>
+
+        <div class="platform-card">Zoom</div>
+
+        <div class="platform-card">Google Meet</div>
+
+      </div>
+
+    </section>
+
+    <!-- PRIVACY -->
+
+    <section class="privacy-section">
+
+      <div class="section-heading">
+
+        <p class="eyebrow">PRIVACY FIRST</p>
+
+        <h2>Your Identity. Your Control.</h2>
+
+        <p>
+
+          RealShift AI is intended for authorized and consensual
+
+          transformation. Never impersonate another person or
+
+          use someone's face or voice without permission.
+
+        </p>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+
+  <footer class="footer">
+
+    <a href="#" class="brand">RealShift <span>AI</span></a>
+
+    <p>© 2026 RealShift AI. All rights reserved.</p>
+
+    <p>Transform responsibly.</p>
+
+  </footer>
+
+  <!-- SUPABASE CONNECTION -->
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+  <script>
+
+    const SUPABASE_URL =
+
+      "https://bebbdwoqdcilcklbzpsm.supabase.co";
+
+    const SUPABASE_PUBLISHABLE_KEY =
+
+      "sb_publishable_1YAWlDicnYETpSBio_jzvQ_kUEC9rDU";
+
+    window.supabaseClient = window.supabase.createClient(
+
+      SUPABASE_URL,
+
+      SUPABASE_PUBLISHABLE_KEY
+
+    );
+
+    // Switch between registration and login
+
+    function showAuth(mode) {
+
+      const signup = document.getElementById("signupForm");
+
+      const login = document.getElementById("loginForm");
+
+      const heading = document.getElementById("authHeading");
+
+      signup.hidden = mode !== "signup";
+
+      login.hidden = mode !== "login";
+
+      heading.textContent =
+
+        mode === "signup" ? "Create Your Account" : "Welcome Back";
+
+      document.getElementById("account").scrollIntoView({
+
+        behavior: "smooth"
+
+      });
+
+    }
+
+    // Create account
+
+    document.getElementById("signupForm")
+
+      .addEventListener("submit", async function(event) {
+
+        event.preventDefault();
+
+        const message = document.getElementById("authMessage");
+
+        const email = document.getElementById("signupEmail").value;
+
+        const password = document.getElementById("signupPassword").value;
+
+        message.textContent = "Creating your account...";
+
+        const { data, error } =
+
+          await window.supabaseClient.auth.signUp({
+
+            email: email,
+
+            password: password
+
+          });
+
+        if (error) {
+
+          message.textContent = error.message;
+
+          return;
+
+        }
+
+        message.textContent =
+
+          "Account request received. Check your email if verification is required.";
+
+      });
+
+    // Log in
+
+    document.getElementById("loginForm")
+
+      .addEventListener("submit", async function(event) {
+
+        event.preventDefault();
+
+        const message = document.getElementById("authMessage");
+
+        const email = document.getElementById("loginEmail").value;
+
+        const password = document.getElementById("loginPassword").value;
+
+        message.textContent = "Signing you in...";
+
+        const { data, error } =
+
+          await window.supabaseClient.auth.signInWithPassword({
+
+            email: email,
+
+            password: password
+
+          });
+
+        if (error) {
+
+          message.textContent = error.message;
+
+          return;
+
+        }
+
+        message.textContent = "Login successful. Welcome to RealShift AI!";
+
+      });
+
+  </script>
+
+  <!-- EXISTING CAMERA AND MICROPHONE SCRIPT -->
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
